@@ -1,0 +1,1091 @@
+LEFT          Valid=2534   | Close=0      | Close %=  0.00% | AVG Z=4.21 m | Obstacle=False
+LEFT-CENTER   Valid=218    | Close=0      | Close %=  0.00% | AVG Z=4.91 m | Obstacle=False
+CENTER        Valid=14     | Close=0      | Close %=  0.00% | AVG Z=3.26 m | Obstacle=False
+RIGHT-CENTER  Valid=668    | Close=0      | Close %=  0.00% | AVG Z=5.54 m | Obstacle=False
+RIGHT         Valid=13     | Close=0      | Close %=  0.00% | AVG Z=3.92 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SLAM
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:SLAM balra
+Akutáls kordináták: [0.0, 0.45, 0.0, 0.0]
+A user döntése: SB
+OBJECT_START_POINT: []
+Aktuális DRÓN kordináták: [-1.5, -1.2, 0.5, 0.0]
+LEFT          Valid=2640   | Close=1      | Close %=  0.04% | AVG Z=4.29 m | Obstacle=False
+LEFT-CENTER   Valid=265    | Close=0      | Close %=  0.00% | AVG Z=4.90 m | Obstacle=False
+CENTER        Valid=25     | Close=0      | Close %=  0.00% | AVG Z=6.09 m | Obstacle=False
+RIGHT-CENTER  Valid=388    | Close=0      | Close %=  0.00% | AVG Z=5.36 m | Obstacle=False
+RIGHT         Valid=31     | Close=0      | Close %=  0.00% | AVG Z=5.09 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SLAM
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.02%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:SLAM balra
+Akutáls kordináták: [0.0, 0.9, 0.0, 0.0]
+A user döntése: SB
+OBJECT_START_POINT: []
+Aktuális DRÓN kordináták: [-1.5, -0.8999999999999999, 0.5, 0.0]
+LEFT          Valid=5013   | Close=0      | Close %=  0.00% | AVG Z=4.20 m | Obstacle=False
+LEFT-CENTER   Valid=1049   | Close=0      | Close %=  0.00% | AVG Z=4.40 m | Obstacle=False
+CENTER        Valid=68     | Close=0      | Close %=  0.00% | AVG Z=4.24 m | Obstacle=False
+RIGHT-CENTER  Valid=113    | Close=0      | Close %=  0.00% | AVG Z=4.98 m | Obstacle=False
+RIGHT         Valid=149    | Close=0      | Close %=  0.00% | AVG Z=5.04 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SLAM
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:SLAM balra
+Akutáls kordináták: [0.0, 1.35, 0.0, 0.0]
+A user döntése: SB
+OBJECT_START_POINT: []
+Aktuális DRÓN kordináták: [-1.5, -0.5999999999999999, 0.5, 0.0]
+LEFT          Valid=5902   | Close=0      | Close %=  0.00% | AVG Z=4.16 m | Obstacle=False
+LEFT-CENTER   Valid=5900   | Close=0      | Close %=  0.00% | AVG Z=4.31 m | Obstacle=False
+CENTER        Valid=121    | Close=0      | Close %=  0.00% | AVG Z=5.24 m | Obstacle=False
+RIGHT-CENTER  Valid=139    | Close=5      | Close %=  3.60% | AVG Z=5.91 m | Obstacle=False
+RIGHT         Valid=151    | Close=0      | Close %=  0.00% | AVG Z=4.70 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SLAM
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 1.80%
+DÖNTÉS:SLAM balra
+Akutáls kordináták: [0.0, 1.8, 0.0, 0.0]
+A user döntése: SB
+OBJECT_START_POINT: []
+Aktuális DRÓN kordináták: [-1.5, -0.2999999999999999, 0.5, 0.0]
+LEFT          Valid=33491  | Close=0      | Close %=  0.00% | AVG Z=0.97 m | Obstacle=False
+LEFT-CENTER   Valid=13879  | Close=0      | Close %=  0.00% | AVG Z=3.68 m | Obstacle=False
+CENTER        Valid=1903   | Close=0      | Close %=  0.00% | AVG Z=4.41 m | Obstacle=False
+RIGHT-CENTER  Valid=9      | Close=0      | Close %=  0.00% | AVG Z=3.10 m | Obstacle=False
+RIGHT         Valid=184    | Close=0      | Close %=  0.00% | AVG Z=4.80 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SLAM
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:SLAM balra
+Akutáls kordináták: [0.0, 2.25, 0.0, 0.0]
+A user döntése: SB
+OBJECT_START_POINT: []
+Aktuális DRÓN kordináták: [-1.5, 1.1102230246251565e-16, 0.5, 0.0]
+LEFT          Valid=309    | Close=0      | Close %=  0.00% | AVG Z=4.22 m | Obstacle=False
+LEFT-CENTER   Valid=33126  | Close=0      | Close %=  0.00% | AVG Z=0.89 m | Obstacle=False
+CENTER        Valid=12976  | Close=0      | Close %=  0.00% | AVG Z=1.29 m | Obstacle=False
+RIGHT-CENTER  Valid=30     | Close=0      | Close %=  0.00% | AVG Z=4.71 m | Obstacle=False
+RIGHT         Valid=49     | Close=0      | Close %=  0.00% | AVG Z=4.67 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SEARCING
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:SLAM balra
+Akutáls kordináták: [0.0, 2.4, 0.0, 0.0]
+A user döntése: B
+OBJECT_START_POINT: []
+Aktuális DRÓN kordináták: [-1.65, 0.14999999999999997, 0.5, 0.0]
+LEFT          Valid=2311   | Close=4      | Close %=  0.17% | AVG Z=3.75 m | Obstacle=False
+LEFT-CENTER   Valid=5078   | Close=0      | Close %=  0.00% | AVG Z=4.10 m | Obstacle=False
+CENTER        Valid=16818  | Close=0      | Close %=  0.00% | AVG Z=3.08 m | Obstacle=False
+RIGHT-CENTER  Valid=34673  | Close=0      | Close %=  0.00% | AVG Z=0.91 m | Obstacle=False
+RIGHT         Valid=162    | Close=1      | Close %=  0.62% | AVG Z=0.91 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SEARCING
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.09%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.31%
+DÖNTÉS:J
+Akutáls kordináták: [0.0, 2.25, 0.0, 0.0]
+A user döntése: J
+OBJECT_START_POINT: []
+Aktuális DRÓN kordináták: [-1.7999999999999998, 0.0, 0.5, 0.0]
+LEFT          Valid=3811   | Close=7      | Close %=  0.18% | AVG Z=3.44 m | Obstacle=False
+LEFT-CENTER   Valid=1762   | Close=0      | Close %=  0.00% | AVG Z=4.15 m | Obstacle=False
+CENTER        Valid=13741  | Close=0      | Close %=  0.00% | AVG Z=4.19 m | Obstacle=False
+RIGHT-CENTER  Valid=21749  | Close=0      | Close %=  0.00% | AVG Z=0.96 m | Obstacle=False
+RIGHT         Valid=25453  | Close=0      | Close %=  0.00% | AVG Z=0.92 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SEARCING
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.09%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:J
+Akutáls kordináták: [0.0, 2.1, 0.0, 0.0]
+A user döntése: J
+OBJECT_START_POINT: []
+Aktuális DRÓN kordináták: [-1.95, -0.14999999999999997, 0.5, 0.0]
+LEFT          Valid=2308   | Close=0      | Close %=  0.00% | AVG Z=3.66 m | Obstacle=False
+LEFT-CENTER   Valid=4005   | Close=0      | Close %=  0.00% | AVG Z=4.09 m | Obstacle=False
+CENTER        Valid=13216  | Close=0      | Close %=  0.00% | AVG Z=3.86 m | Obstacle=False
+RIGHT-CENTER  Valid=34680  | Close=0      | Close %=  0.00% | AVG Z=0.89 m | Obstacle=False
+RIGHT         Valid=7419   | Close=0      | Close %=  0.00% | AVG Z=0.89 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SEARCING
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:J
+Akutáls kordináták: [0.0, 1.95, 0.0, 0.0]
+A user döntése: J
+OBJECT_START_POINT: []
+Aktuális DRÓN kordináták: [-2.1, -0.3, 0.5, 0.0]
+LEFT          Valid=1316   | Close=3      | Close %=  0.23% | AVG Z=3.95 m | Obstacle=False
+LEFT-CENTER   Valid=5854   | Close=0      | Close %=  0.00% | AVG Z=4.14 m | Obstacle=False
+CENTER        Valid=28034  | Close=0      | Close %=  0.00% | AVG Z=1.49 m | Obstacle=False
+RIGHT-CENTER  Valid=16260  | Close=0      | Close %=  0.00% | AVG Z=0.92 m | Obstacle=False
+RIGHT         Valid=14     | Close=0      | Close %=  0.00% | AVG Z=4.08 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SEARCING
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.11%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:E
+Akutáls kordináták: [0.15, 1.95, 0.0, 0.0]
+A user döntése: E
+OBJECT_START_POINT: []
+Aktuális DRÓN kordináták: [-2.1, -0.3, 0.5, 0.0]
+LEFT          Valid=675    | Close=0      | Close %=  0.00% | AVG Z=3.99 m | Obstacle=False
+LEFT-CENTER   Valid=11360  | Close=0      | Close %=  0.00% | AVG Z=2.18 m | Obstacle=False
+CENTER        Valid=32303  | Close=0      | Close %=  0.00% | AVG Z=0.94 m | Obstacle=False
+RIGHT-CENTER  Valid=33     | Close=0      | Close %=  0.00% | AVG Z=4.41 m | Obstacle=False
+RIGHT         Valid=24     | Close=0      | Close %=  0.00% | AVG Z=2.62 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SEARCING
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:E
+Akutáls kordináták: [0.3, 1.95, 0.0, 0.0]
+A user döntése: E
+OBJECT_START_POINT: []
+Aktuális DRÓN kordináták: [-2.1, -0.3, 0.5, 0.0]
+LEFT          Valid=802    | Close=4      | Close %=  0.50% | AVG Z=3.88 m | Obstacle=False
+LEFT-CENTER   Valid=13254  | Close=9806   | Close %= 73.99% | AVG Z=1.63 m | Obstacle=True
+CENTER        Valid=34680  | Close=34680  | Close %=100.00% | AVG Z=0.78 m | Obstacle=True
+RIGHT-CENTER  Valid=2266   | Close=2220   | Close %= 97.97% | AVG Z=0.85 m | Obstacle=True
+RIGHT         Valid=5      | Close=2      | Close %= 40.00% | AVG Z=2.67 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: True
+BAL OLDAL:  37.24%
+KÖZÉP:100.00%
+JOBB OLDAL: 68.98%
+DÖNTÉS:B
+Akutáls kordináták: [0.3, 2.1, 0.0, 0.0]
+A user döntése: B
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-2.25, -0.14999999999999997, 0.5, 0.0]
+Az objektum nincs megkerülve
+LEFT          Valid=408    | Close=13     | Close %=  3.19% | AVG Z=3.74 m | Obstacle=False
+LEFT-CENTER   Valid=21774  | Close=21771  | Close %= 99.99% | AVG Z=0.64 m | Obstacle=True
+CENTER        Valid=34680  | Close=34680  | Close %=100.00% | AVG Z=0.63 m | Obstacle=True
+RIGHT-CENTER  Valid=1950   | Close=1917   | Close %= 98.31% | AVG Z=0.69 m | Obstacle=True
+RIGHT         Valid=37     | Close=8      | Close %= 21.62% | AVG Z=3.74 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: True
+BAL OLDAL:  51.59%
+KÖZÉP:100.00%
+JOBB OLDAL: 59.96%
+DÖNTÉS:B
+Akutáls kordináták: [0.3, 2.25, 0.0, 0.0]
+A user döntése: B
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-2.4, 0.0, 0.5, 0.0]
+Az objektum nincs megkerülve
+LEFT          Valid=442    | Close=0      | Close %=  0.00% | AVG Z=3.90 m | Obstacle=False
+LEFT-CENTER   Valid=9847   | Close=1406   | Close %= 14.28% | AVG Z=3.39 m | Obstacle=False
+CENTER        Valid=34680  | Close=34680  | Close %=100.00% | AVG Z=0.64 m | Obstacle=True
+RIGHT-CENTER  Valid=21545  | Close=21543  | Close %= 99.99% | AVG Z=0.64 m | Obstacle=True
+RIGHT         Valid=22     | Close=18     | Close %= 81.82% | AVG Z=1.00 m | Obstacle=True
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: True
+BAL OLDAL:  7.14%
+KÖZÉP:100.00%
+JOBB OLDAL: 90.90%
+DÖNTÉS:B
+Akutáls kordináták: [0.3, 2.4, 0.0, 0.0]
+A user döntése: B
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-2.55, 0.14999999999999997, 0.5, 0.0]
+Az objektum nincs megkerülve
+LEFT          Valid=1750   | Close=0      | Close %=  0.00% | AVG Z=3.62 m | Obstacle=False
+LEFT-CENTER   Valid=7811   | Close=0      | Close %=  0.00% | AVG Z=3.83 m | Obstacle=False
+CENTER        Valid=16813  | Close=5460   | Close %= 32.47% | AVG Z=2.87 m | Obstacle=False
+RIGHT-CENTER  Valid=34680  | Close=34680  | Close %=100.00% | AVG Z=0.63 m | Obstacle=True
+RIGHT         Valid=20637  | Close=20630  | Close %= 99.97% | AVG Z=0.62 m | Obstacle=True
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:32.47%
+JOBB OLDAL: 99.98%
+DÖNTÉS:B
+Akutáls kordináták: [0.3, 2.55, 0.0, 0.0]
+A user döntése: B
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-2.6999999999999997, 0.3, 0.5, 0.0]
+Az objektum nincs megkerülve
+LEFT          Valid=1682   | Close=0      | Close %=  0.00% | AVG Z=3.60 m | Obstacle=False
+LEFT-CENTER   Valid=6075   | Close=0      | Close %=  0.00% | AVG Z=3.80 m | Obstacle=False
+CENTER        Valid=12941  | Close=0      | Close %=  0.00% | AVG Z=3.90 m | Obstacle=False
+RIGHT-CENTER  Valid=26958  | Close=25046  | Close %= 92.91% | AVG Z=0.65 m | Obstacle=True
+RIGHT         Valid=35360  | Close=35360  | Close %=100.00% | AVG Z=0.61 m | Obstacle=True
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 96.45%
+DÖNTÉS:B
+Akutáls kordináták: [0.3, 2.7, 0.0, 0.0]
+A user döntése: B
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-2.85, 0.45, 0.5, 0.0]
+Az objektum nincs megkerülve
+LEFT          Valid=4232   | Close=0      | Close %=  0.00% | AVG Z=3.47 m | Obstacle=False
+LEFT-CENTER   Valid=2853   | Close=0      | Close %=  0.00% | AVG Z=3.84 m | Obstacle=False
+CENTER        Valid=16797  | Close=0      | Close %=  0.00% | AVG Z=3.89 m | Obstacle=False
+RIGHT-CENTER  Valid=6213   | Close=2      | Close %=  0.03% | AVG Z=1.28 m | Obstacle=False
+RIGHT         Valid=35303  | Close=34597  | Close %= 98.00% | AVG Z=0.66 m | Obstacle=True
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 49.02%
+DÖNTÉS:BF
+Akutáls kordináták: [1.2, 3.6, 0.0, -1.5707963267948966]
+A user döntése: BF
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-2.1, 1.35, 0.5, -1.5707963267948966]
+Az objektum nincs megkerülve
+LEFT          Valid=11295  | Close=0      | Close %=  0.00% | AVG Z=3.18 m | Obstacle=False
+LEFT-CENTER   Valid=349    | Close=0      | Close %=  0.00% | AVG Z=4.80 m | Obstacle=False
+CENTER        Valid=16553  | Close=0      | Close %=  0.00% | AVG Z=3.86 m | Obstacle=False
+RIGHT-CENTER  Valid=2333   | Close=0      | Close %=  0.00% | AVG Z=4.02 m | Obstacle=False
+RIGHT         Valid=13229  | Close=3796   | Close %= 28.69% | AVG Z=0.85 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 14.35%
+DÖNTÉS:Last DECISON van most BF után B
+Akutáls kordináták: [1.35, 3.6, 0.0, -1.5707963267948966]
+A user döntése: B
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-2.1, 1.35, 0.5, -1.5707963267948966]
+Az objektum nincs megkerülve
+LEFT          Valid=0      | Close=0      | Close %=  0.00% | AVG Z=0.00 m | Obstacle=False
+LEFT-CENTER   Valid=0      | Close=0      | Close %=  0.00% | AVG Z=0.00 m | Obstacle=False
+CENTER        Valid=5737   | Close=5534   | Close %= 96.46% | AVG Z=0.74 m | Obstacle=True
+RIGHT-CENTER  Valid=584    | Close=510    | Close %= 87.33% | AVG Z=1.14 m | Obstacle=True
+RIGHT         Valid=24     | Close=1      | Close %=  4.17% | AVG Z=2.55 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: True
+BAL OLDAL:  0.00%
+KÖZÉP:96.46%
+JOBB OLDAL: 45.75%
+DÖNTÉS:B
+Akutáls kordináták: [1.5, 3.6, 0.0, -1.5707963267948966]
+A user döntése: B
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-2.1, 1.35, 0.5, -1.5707963267948966]
+Az objektum nincs megkerülve
+LEFT          Valid=61     | Close=0      | Close %=  0.00% | AVG Z=3.70 m | Obstacle=False
+LEFT-CENTER   Valid=31314  | Close=31310  | Close %= 99.99% | AVG Z=0.69 m | Obstacle=True
+CENTER        Valid=22021  | Close=21811  | Close %= 99.05% | AVG Z=0.72 m | Obstacle=True
+RIGHT-CENTER  Valid=194    | Close=95     | Close %= 48.97% | AVG Z=2.20 m | Obstacle=False
+RIGHT         Valid=27     | Close=0      | Close %=  0.00% | AVG Z=3.58 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: True
+BAL OLDAL:  49.99%
+KÖZÉP:99.05%
+JOBB OLDAL: 24.48%
+DÖNTÉS:B
+Akutáls kordináták: [1.65, 3.6, 0.0, -1.5707963267948966]
+A user döntése: B
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-2.1, 1.35, 0.5, -1.5707963267948966]
+Az objektum nincs megkerülve
+LEFT          Valid=38     | Close=0      | Close %=  0.00% | AVG Z=2.66 m | Obstacle=False
+LEFT-CENTER   Valid=58     | Close=2      | Close %=  3.45% | AVG Z=4.33 m | Obstacle=False
+CENTER        Valid=21029  | Close=20853  | Close %= 99.16% | AVG Z=0.76 m | Obstacle=True
+RIGHT-CENTER  Valid=31060  | Close=31060  | Close %=100.00% | AVG Z=0.71 m | Obstacle=True
+RIGHT         Valid=3      | Close=0      | Close %=  0.00% | AVG Z=1.30 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: True
+BAL OLDAL:  1.72%
+KÖZÉP:99.16%
+JOBB OLDAL: 50.00%
+DÖNTÉS:B
+Akutáls kordináták: [1.8, 3.6, 0.0, -1.5707963267948966]
+A user döntése: B
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-2.1, 1.35, 0.5, -1.5707963267948966]
+Az objektum nincs megkerülve
+LEFT          Valid=34     | Close=0      | Close %=  0.00% | AVG Z=2.73 m | Obstacle=False
+LEFT-CENTER   Valid=19     | Close=0      | Close %=  0.00% | AVG Z=5.64 m | Obstacle=False
+CENTER        Valid=404    | Close=130    | Close %= 32.18% | AVG Z=4.10 m | Obstacle=False
+RIGHT-CENTER  Valid=23353  | Close=21457  | Close %= 91.88% | AVG Z=0.66 m | Obstacle=True
+RIGHT         Valid=35360  | Close=35360  | Close %=100.00% | AVG Z=0.60 m | Obstacle=True
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:32.18%
+JOBB OLDAL: 95.94%
+DÖNTÉS:B
+Akutáls kordináták: [1.95, 3.6, 0.0, -1.5707963267948966]
+A user döntése: B
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-2.1, 1.35, 0.5, -1.5707963267948966]
+Az objektum nincs megkerülve
+LEFT          Valid=47     | Close=0      | Close %=  0.00% | AVG Z=4.58 m | Obstacle=False
+LEFT-CENTER   Valid=133    | Close=0      | Close %=  0.00% | AVG Z=3.13 m | Obstacle=False
+CENTER        Valid=684    | Close=138    | Close %= 20.18% | AVG Z=4.74 m | Obstacle=False
+RIGHT-CENTER  Valid=599    | Close=73     | Close %= 12.19% | AVG Z=4.44 m | Obstacle=False
+RIGHT         Valid=32596  | Close=30673  | Close %= 94.10% | AVG Z=0.63 m | Obstacle=True
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:20.18%
+JOBB OLDAL: 53.14%
+DÖNTÉS:BF
+Akutáls kordináták: [2.85, 2.7, 0.0, -3.141592653589793]
+A user döntése: BF
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-1.3499999999999999, 0.45, 0.5, -3.141592653589793]
+Az objektum nincs megkerülve
+LEFT          Valid=30     | Close=10     | Close %= 33.33% | AVG Z=2.74 m | Obstacle=False
+LEFT-CENTER   Valid=134    | Close=0      | Close %=  0.00% | AVG Z=4.86 m | Obstacle=False
+CENTER        Valid=646    | Close=174    | Close %= 26.93% | AVG Z=4.46 m | Obstacle=False
+RIGHT-CENTER  Valid=343    | Close=26     | Close %=  7.58% | AVG Z=4.06 m | Obstacle=False
+RIGHT         Valid=14112  | Close=8909   | Close %= 63.13% | AVG Z=0.78 m | Obstacle=True
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: False
+BAL OLDAL:  16.67%
+KÖZÉP:26.93%
+JOBB OLDAL: 35.36%
+DÖNTÉS:Last DECISON van most BF után B
+Akutáls kordináták: [2.85, 2.55, 0.0, -3.141592653589793]
+A user döntése: B
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-1.5, 0.3, 0.5, -3.141592653589793]
+Az objektum nincs megkerülve
+LEFT          Valid=22949  | Close=0      | Close %=  0.00% | AVG Z=0.86 m | Obstacle=False
+LEFT-CENTER   Valid=29164  | Close=0      | Close %=  0.00% | AVG Z=0.89 m | Obstacle=False
+CENTER        Valid=220    | Close=0      | Close %=  0.00% | AVG Z=5.00 m | Obstacle=False
+RIGHT-CENTER  Valid=80     | Close=0      | Close %=  0.00% | AVG Z=3.93 m | Obstacle=False
+RIGHT         Valid=117    | Close=0      | Close %=  0.00% | AVG Z=3.38 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:E
+Akutáls kordináták: [2.7, 2.55, 0.0, -3.141592653589793]
+A user döntése: E
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-1.7999999999999998, 0.3, 0.5, -3.141592653589793]
+Az objektum nincs megkerülve
+LEFT          Valid=24242  | Close=2      | Close %=  0.01% | AVG Z=0.98 m | Obstacle=False
+LEFT-CENTER   Valid=21703  | Close=0      | Close %=  0.00% | AVG Z=1.03 m | Obstacle=False
+CENTER        Valid=149    | Close=0      | Close %=  0.00% | AVG Z=5.31 m | Obstacle=False
+RIGHT-CENTER  Valid=104    | Close=0      | Close %=  0.00% | AVG Z=3.62 m | Obstacle=False
+RIGHT         Valid=68     | Close=0      | Close %=  0.00% | AVG Z=3.57 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:E
+Akutáls kordináták: [2.55, 2.55, 0.0, -3.141592653589793]
+A user döntése: E
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-2.1, 0.3, 0.5, -3.141592653589793]
+Az objektum nincs megkerülve
+LEFT          Valid=17632  | Close=2      | Close %=  0.01% | AVG Z=0.90 m | Obstacle=False
+LEFT-CENTER   Valid=29997  | Close=0      | Close %=  0.00% | AVG Z=0.90 m | Obstacle=False
+CENTER        Valid=199    | Close=0      | Close %=  0.00% | AVG Z=5.07 m | Obstacle=False
+RIGHT-CENTER  Valid=124    | Close=0      | Close %=  0.00% | AVG Z=4.31 m | Obstacle=False
+RIGHT         Valid=112    | Close=0      | Close %=  0.00% | AVG Z=3.53 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.01%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:E
+Akutáls kordináták: [2.4, 2.55, 0.0, -3.141592653589793]
+A user döntése: E
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-2.4, 0.3, 0.5, -3.141592653589793]
+Az objektum nincs megkerülve
+LEFT          Valid=12196  | Close=12078  | Close %= 99.03% | AVG Z=0.77 m | Obstacle=True
+LEFT-CENTER   Valid=34680  | Close=34680  | Close %=100.00% | AVG Z=0.73 m | Obstacle=True
+CENTER        Valid=8392   | Close=4736   | Close %= 56.43% | AVG Z=0.98 m | Obstacle=False
+RIGHT-CENTER  Valid=111    | Close=0      | Close %=  0.00% | AVG Z=3.46 m | Obstacle=False
+RIGHT         Valid=145    | Close=0      | Close %=  0.00% | AVG Z=3.78 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: False
+BAL OLDAL:  99.52%
+KÖZÉP:56.43%
+JOBB OLDAL: 0.00%
+DÖNTÉS:E
+Akutáls kordináták: [2.4, 2.4, 0.0, -3.141592653589793]
+A user döntése: B
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-2.55, 0.14999999999999997, 0.5, -3.141592653589793]
+Az objektum nincs megkerülve
+LEFT          Valid=34680  | Close=34680  | Close %=100.00% | AVG Z=0.52 m | Obstacle=True
+LEFT-CENTER   Valid=34680  | Close=34680  | Close %=100.00% | AVG Z=0.54 m | Obstacle=True
+CENTER        Valid=1612   | Close=1356   | Close %= 84.12% | AVG Z=1.38 m | Obstacle=True
+RIGHT-CENTER  Valid=62     | Close=0      | Close %=  0.00% | AVG Z=3.83 m | Obstacle=False
+RIGHT         Valid=137    | Close=3      | Close %=  2.19% | AVG Z=3.71 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: True
+BAL OLDAL:  100.00%
+KÖZÉP:84.12%
+JOBB OLDAL: 1.09%
+DÖNTÉS:B
+Akutáls kordináták: [2.4, 2.25, 0.0, -3.141592653589793]
+A user döntése: B
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-2.6999999999999997, 0.0, 0.5, -3.141592653589793]
+Az objektum nincs megkerülve
+LEFT          Valid=25425  | Close=25358  | Close %= 99.74% | AVG Z=0.52 m | Obstacle=True
+LEFT-CENTER   Valid=34680  | Close=34680  | Close %=100.00% | AVG Z=0.51 m | Obstacle=True
+CENTER        Valid=16354  | Close=16085  | Close %= 98.36% | AVG Z=0.63 m | Obstacle=True
+RIGHT-CENTER  Valid=79     | Close=0      | Close %=  0.00% | AVG Z=3.91 m | Obstacle=False
+RIGHT         Valid=176    | Close=0      | Close %=  0.00% | AVG Z=3.74 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: True
+BAL OLDAL:  99.87%
+KÖZÉP:98.36%
+JOBB OLDAL: 0.00%
+DÖNTÉS:B
+Akutáls kordináták: [2.4, 2.1, 0.0, -3.141592653589793]
+A user döntése: B
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-2.85, -0.14999999999999997, 0.5, -3.141592653589793]
+Az objektum nincs megkerülve
+LEFT          Valid=194    | Close=7      | Close %=  3.61% | AVG Z=3.47 m | Obstacle=False
+LEFT-CENTER   Valid=32011  | Close=32002  | Close %= 99.97% | AVG Z=0.51 m | Obstacle=True
+CENTER        Valid=34680  | Close=34680  | Close %=100.00% | AVG Z=0.50 m | Obstacle=True
+RIGHT-CENTER  Valid=5882   | Close=5840   | Close %= 99.29% | AVG Z=0.52 m | Obstacle=True
+RIGHT         Valid=130    | Close=11     | Close %=  8.46% | AVG Z=3.85 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: True
+BAL OLDAL:  51.79%
+KÖZÉP:100.00%
+JOBB OLDAL: 53.87%
+DÖNTÉS:B
+Akutáls kordináták: [2.4, 1.95, 0.0, -3.141592653589793]
+A user döntése: B
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-3.0, -0.3, 0.5, -3.141592653589793]
+Az objektum nincs megkerülve
+LEFT          Valid=197    | Close=1      | Close %=  0.51% | AVG Z=3.11 m | Obstacle=False
+LEFT-CENTER   Valid=92     | Close=22     | Close %= 23.91% | AVG Z=2.69 m | Obstacle=False
+CENTER        Valid=29059  | Close=29054  | Close %= 99.98% | AVG Z=0.51 m | Obstacle=True
+RIGHT-CENTER  Valid=34680  | Close=34680  | Close %=100.00% | AVG Z=0.50 m | Obstacle=True
+RIGHT         Valid=9644   | Close=9528   | Close %= 98.80% | AVG Z=0.53 m | Obstacle=True
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: True
+BAL OLDAL:  12.21%
+KÖZÉP:99.98%
+JOBB OLDAL: 99.40%
+DÖNTÉS:B
+Akutáls kordináták: [2.4, 1.8, 0.0, -3.141592653589793]
+A user döntése: B
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-3.15, -0.45, 0.5, -3.141592653589793]
+Az objektum nincs megkerülve
+LEFT          Valid=174    | Close=0      | Close %=  0.00% | AVG Z=3.27 m | Obstacle=False
+LEFT-CENTER   Valid=124    | Close=0      | Close %=  0.00% | AVG Z=4.41 m | Obstacle=False
+CENTER        Valid=205    | Close=1      | Close %=  0.49% | AVG Z=4.83 m | Obstacle=False
+RIGHT-CENTER  Valid=24682  | Close=24666  | Close %= 99.94% | AVG Z=0.53 m | Obstacle=True
+RIGHT         Valid=11755  | Close=11755  | Close %=100.00% | AVG Z=0.49 m | Obstacle=True
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.49%
+JOBB OLDAL: 99.97%
+DÖNTÉS:B
+Akutáls kordináták: [2.4, 1.65, 0.0, -3.141592653589793]
+A user döntése: B
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-3.3, -0.6000000000000001, 0.5, -3.141592653589793]
+Az objektum nincs megkerülve
+LEFT          Valid=160    | Close=2      | Close %=  1.25% | AVG Z=3.30 m | Obstacle=False
+LEFT-CENTER   Valid=165    | Close=3      | Close %=  1.82% | AVG Z=4.55 m | Obstacle=False
+CENTER        Valid=88     | Close=0      | Close %=  0.00% | AVG Z=3.59 m | Obstacle=False
+RIGHT-CENTER  Valid=3658   | Close=3539   | Close %= 96.75% | AVG Z=0.86 m | Obstacle=True
+RIGHT         Valid=22278  | Close=22278  | Close %=100.00% | AVG Z=0.57 m | Obstacle=True
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: False
+BAL OLDAL:  1.53%
+KÖZÉP:0.00%
+JOBB OLDAL: 98.37%
+DÖNTÉS:B
+Akutáls kordináták: [2.4, 1.5, 0.0, -3.141592653589793]
+A user döntése: B
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-3.4499999999999997, -0.75, 0.5, -3.141592653589793]
+Az objektum nincs megkerülve
+LEFT          Valid=188    | Close=0      | Close %=  0.00% | AVG Z=3.56 m | Obstacle=False
+LEFT-CENTER   Valid=145    | Close=1      | Close %=  0.69% | AVG Z=4.14 m | Obstacle=False
+CENTER        Valid=142    | Close=3      | Close %=  2.11% | AVG Z=3.86 m | Obstacle=False
+RIGHT-CENTER  Valid=125    | Close=1      | Close %=  0.80% | AVG Z=4.04 m | Obstacle=False
+RIGHT         Valid=13238  | Close=13184  | Close %= 99.59% | AVG Z=0.72 m | Obstacle=True
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.34%
+KÖZÉP:2.11%
+JOBB OLDAL: 50.20%
+DÖNTÉS:BF
+Akutáls kordináták: [1.5, 0.6, 0.0, 1.5707963267948966]
+A user döntése: BF
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-4.5, -1.6500000000000001, 0.5, 1.5707963267948966]
+Az objektum nincs megkerülve
+LEFT          Valid=163    | Close=0      | Close %=  0.00% | AVG Z=3.34 m | Obstacle=False
+LEFT-CENTER   Valid=133    | Close=0      | Close %=  0.00% | AVG Z=4.56 m | Obstacle=False
+CENTER        Valid=169    | Close=0      | Close %=  0.00% | AVG Z=4.39 m | Obstacle=False
+RIGHT-CENTER  Valid=92     | Close=0      | Close %=  0.00% | AVG Z=4.20 m | Obstacle=False
+RIGHT         Valid=77     | Close=1      | Close %=  1.30% | AVG Z=3.42 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.65%
+DÖNTÉS:Last DECISON van most BF után B
+Akutáls kordináták: [1.35, 0.6, 0.0, 1.5707963267948966]
+A user döntése: B
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-4.800000000000001, -1.6500000000000001, 0.5, 1.5707963267948966]
+Az objektum nincs megkerülve
+LEFT          Valid=8384   | Close=0      | Close %=  0.00% | AVG Z=4.34 m | Obstacle=False
+LEFT-CENTER   Valid=22600  | Close=0      | Close %=  0.00% | AVG Z=4.29 m | Obstacle=False
+CENTER        Valid=26850  | Close=0      | Close %=  0.00% | AVG Z=2.95 m | Obstacle=False
+RIGHT-CENTER  Valid=27931  | Close=0      | Close %=  0.00% | AVG Z=2.39 m | Obstacle=False
+RIGHT         Valid=11564  | Close=0      | Close %=  0.00% | AVG Z=4.10 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:E
+Akutáls kordináták: [1.35, 0.75, 0.0, 1.5707963267948966]
+A user döntése: E
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-4.95, -1.5, 0.5, 1.5707963267948966]
+Az objektum nincs megkerülve
+LEFT          Valid=9392   | Close=0      | Close %=  0.00% | AVG Z=4.17 m | Obstacle=False
+LEFT-CENTER   Valid=20207  | Close=0      | Close %=  0.00% | AVG Z=4.13 m | Obstacle=False
+CENTER        Valid=31562  | Close=0      | Close %=  0.00% | AVG Z=1.49 m | Obstacle=False
+RIGHT-CENTER  Valid=19817  | Close=0      | Close %=  0.00% | AVG Z=3.35 m | Obstacle=False
+RIGHT         Valid=11502  | Close=0      | Close %=  0.00% | AVG Z=3.95 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:E
+Akutáls kordináták: [1.35, 0.9, 0.0, 1.5707963267948966]
+A user döntése: E
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-5.1000000000000005, -1.35, 0.5, 1.5707963267948966]
+Az objektum nincs megkerülve
+LEFT          Valid=15162  | Close=0      | Close %=  0.00% | AVG Z=3.90 m | Obstacle=False
+LEFT-CENTER   Valid=25699  | Close=0      | Close %=  0.00% | AVG Z=3.86 m | Obstacle=False
+CENTER        Valid=31449  | Close=0      | Close %=  0.00% | AVG Z=1.89 m | Obstacle=False
+RIGHT-CENTER  Valid=31231  | Close=0      | Close %=  0.00% | AVG Z=1.64 m | Obstacle=False
+RIGHT         Valid=18676  | Close=0      | Close %=  0.00% | AVG Z=3.68 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:E
+Akutáls kordináták: [1.35, 1.05, 0.0, 1.5707963267948966]
+A user döntése: E
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-5.25, -1.2, 0.5, 1.5707963267948966]
+Az objektum nincs megkerülve
+LEFT          Valid=16306  | Close=7      | Close %=  0.04% | AVG Z=3.76 m | Obstacle=False
+LEFT-CENTER   Valid=27176  | Close=0      | Close %=  0.00% | AVG Z=3.72 m | Obstacle=False
+CENTER        Valid=26715  | Close=4628   | Close %= 17.32% | AVG Z=3.16 m | Obstacle=False
+RIGHT-CENTER  Valid=34680  | Close=34680  | Close %=100.00% | AVG Z=0.71 m | Obstacle=True
+RIGHT         Valid=23032  | Close=13587  | Close %= 58.99% | AVG Z=1.87 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.02%
+KÖZÉP:17.32%
+JOBB OLDAL: 79.50%
+DÖNTÉS:E
+Akutáls kordináták: [1.2, 1.05, 0.0, 1.5707963267948966]
+A user döntése: B
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-5.550000000000001, -1.2, 0.5, 1.5707963267948966]
+Az objektum nincs megkerülve
+LEFT          Valid=19625  | Close=0      | Close %=  0.00% | AVG Z=3.64 m | Obstacle=False
+LEFT-CENTER   Valid=30898  | Close=0      | Close %=  0.00% | AVG Z=3.61 m | Obstacle=False
+CENTER        Valid=31329  | Close=15056  | Close %= 48.06% | AVG Z=2.15 m | Obstacle=False
+RIGHT-CENTER  Valid=34680  | Close=34680  | Close %=100.00% | AVG Z=0.60 m | Obstacle=True
+RIGHT         Valid=24867  | Close=11204  | Close %= 45.06% | AVG Z=2.16 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:48.06%
+JOBB OLDAL: 72.53%
+DÖNTÉS:E
+Akutáls kordináták: [1.05, 1.05, 0.0, 1.5707963267948966]
+A user döntése: B
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-5.8500000000000005, -1.2, 0.5, 1.5707963267948966]
+Az objektum nincs megkerülve
+LEFT          Valid=19351  | Close=0      | Close %=  0.00% | AVG Z=3.62 m | Obstacle=False
+LEFT-CENTER   Valid=28604  | Close=0      | Close %=  0.00% | AVG Z=3.59 m | Obstacle=False
+CENTER        Valid=30015  | Close=0      | Close %=  0.00% | AVG Z=3.55 m | Obstacle=False
+RIGHT-CENTER  Valid=31824  | Close=26827  | Close %= 84.30% | AVG Z=1.00 m | Obstacle=True
+RIGHT         Valid=35360  | Close=35360  | Close %=100.00% | AVG Z=0.58 m | Obstacle=True
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 92.15%
+DÖNTÉS:E
+Akutáls kordináták: [0.9, 1.05, 0.0, 1.5707963267948966]
+A user döntése: B
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-6.15, -1.2, 0.5, 1.5707963267948966]
+Az objektum nincs megkerülve
+LEFT          Valid=18203  | Close=0      | Close %=  0.00% | AVG Z=3.60 m | Obstacle=False
+LEFT-CENTER   Valid=29592  | Close=0      | Close %=  0.00% | AVG Z=3.57 m | Obstacle=False
+CENTER        Valid=29087  | Close=0      | Close %=  0.00% | AVG Z=3.53 m | Obstacle=False
+RIGHT-CENTER  Valid=26487  | Close=7084   | Close %= 26.75% | AVG Z=2.56 m | Obstacle=False
+RIGHT         Valid=35360  | Close=35360  | Close %=100.00% | AVG Z=0.57 m | Obstacle=True
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: MAPPING
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 63.37%
+DÖNTÉS:BF
+Akutáls kordináták: [0.0, 1.95, 0.0, 0.0]
+A user döntése: BF
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-7.2, -0.3, 0.5, 0.0]
+Objektum megkerülve!
+LEFT          Valid=702    | Close=1      | Close %=  0.14% | AVG Z=3.87 m | Obstacle=False
+LEFT-CENTER   Valid=7824   | Close=1412   | Close %= 18.05% | AVG Z=3.35 m | Obstacle=False
+CENTER        Valid=34680  | Close=34680  | Close %=100.00% | AVG Z=0.71 m | Obstacle=True
+RIGHT-CENTER  Valid=15863  | Close=15863  | Close %=100.00% | AVG Z=0.71 m | Obstacle=True
+RIGHT         Valid=20     | Close=11     | Close %= 55.00% | AVG Z=1.35 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SLAM
+CENTER_BLOCEKD: True
+BAL OLDAL:  9.09%
+KÖZÉP:100.00%
+JOBB OLDAL: 77.50%
+DÖNTÉS:SLAM balra
+Akutáls kordináták: [0.0, 1.2, 0.0, 0.0]
+A user döntése: SB
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-7.2, -1.2, 0.5, 0.0]
+Az objektum nincs megkerülve
+LEFT          Valid=4673   | Close=0      | Close %=  0.00% | AVG Z=4.34 m | Obstacle=False
+LEFT-CENTER   Valid=2611   | Close=0      | Close %=  0.00% | AVG Z=4.48 m | Obstacle=False
+CENTER        Valid=91     | Close=0      | Close %=  0.00% | AVG Z=5.31 m | Obstacle=False
+RIGHT-CENTER  Valid=14     | Close=0      | Close %=  0.00% | AVG Z=5.20 m | Obstacle=False
+RIGHT         Valid=82     | Close=0      | Close %=  0.00% | AVG Z=5.05 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SLAM
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:SLAM balra
+Akutáls kordináták: [0.15, 1.2, 0.0, 0.0]
+A user döntése: SE
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-7.3500000000000005, -0.8999999999999999, 0.5, 0.0]
+Az objektum nincs megkerülve
+LEFT          Valid=30013  | Close=0      | Close %=  0.00% | AVG Z=1.14 m | Obstacle=False
+LEFT-CENTER   Valid=10223  | Close=0      | Close %=  0.00% | AVG Z=4.27 m | Obstacle=False
+CENTER        Valid=643    | Close=0      | Close %=  0.00% | AVG Z=4.56 m | Obstacle=False
+RIGHT-CENTER  Valid=8      | Close=0      | Close %=  0.00% | AVG Z=3.98 m | Obstacle=False
+RIGHT         Valid=91     | Close=0      | Close %=  0.00% | AVG Z=4.59 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SLAM
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:SLAM előre
+Akutáls kordináták: [0.3, 1.2, 0.0, 0.0]
+A user döntése: SE
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-7.3500000000000005, -0.5999999999999999, 0.5, 0.0]
+Az objektum nincs megkerülve
+LEFT          Valid=20814  | Close=0      | Close %=  0.00% | AVG Z=1.39 m | Obstacle=False
+LEFT-CENTER   Valid=12089  | Close=0      | Close %=  0.00% | AVG Z=4.13 m | Obstacle=False
+CENTER        Valid=194    | Close=0      | Close %=  0.00% | AVG Z=4.72 m | Obstacle=False
+RIGHT-CENTER  Valid=15     | Close=0      | Close %=  0.00% | AVG Z=6.07 m | Obstacle=False
+RIGHT         Valid=111    | Close=0      | Close %=  0.00% | AVG Z=4.77 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SLAM
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:SLAM jobra
+Akutáls kordináták: [0.3, 0.75, 0.0, 0.0]
+A user döntése: SJ
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-7.500000000000001, -0.8999999999999999, 0.5, 0.0]
+Az objektum nincs megkerülve
+LEFT          Valid=12642  | Close=0      | Close %=  0.00% | AVG Z=1.86 m | Obstacle=False
+LEFT-CENTER   Valid=11194  | Close=0      | Close %=  0.00% | AVG Z=4.01 m | Obstacle=False
+CENTER        Valid=305    | Close=0      | Close %=  0.00% | AVG Z=4.57 m | Obstacle=False
+RIGHT-CENTER  Valid=37     | Close=0      | Close %=  0.00% | AVG Z=5.70 m | Obstacle=False
+RIGHT         Valid=171    | Close=0      | Close %=  0.00% | AVG Z=4.54 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SLAM
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:SLAM jobra
+Akutáls kordináták: [0.3, 0.3, 0.0, 0.0]
+A user döntése: SJ
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-7.650000000000001, -1.2, 0.5, 0.0]
+Az objektum nincs megkerülve
+LEFT          Valid=7559   | Close=1      | Close %=  0.01% | AVG Z=3.96 m | Obstacle=False
+LEFT-CENTER   Valid=3187   | Close=0      | Close %=  0.00% | AVG Z=4.15 m | Obstacle=False
+CENTER        Valid=124    | Close=0      | Close %=  0.00% | AVG Z=4.86 m | Obstacle=False
+RIGHT-CENTER  Valid=48     | Close=0      | Close %=  0.00% | AVG Z=5.51 m | Obstacle=False
+RIGHT         Valid=238    | Close=0      | Close %=  0.00% | AVG Z=4.67 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SLAM
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.01%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:SLAM jobra
+Akutáls kordináták: [0.3, -0.15, 0.0, 0.0]
+A user döntése: SJ
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-7.800000000000002, -1.5, 0.5, 0.0]
+Az objektum nincs megkerülve
+LEFT          Valid=4426   | Close=0      | Close %=  0.00% | AVG Z=4.03 m | Obstacle=False
+LEFT-CENTER   Valid=1212   | Close=0      | Close %=  0.00% | AVG Z=4.23 m | Obstacle=False
+CENTER        Valid=11     | Close=0      | Close %=  0.00% | AVG Z=4.67 m | Obstacle=False
+RIGHT-CENTER  Valid=281    | Close=0      | Close %=  0.00% | AVG Z=5.16 m | Obstacle=False
+RIGHT         Valid=180    | Close=0      | Close %=  0.00% | AVG Z=4.67 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SLAM
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:SLAM előre
+Akutáls kordináták: [0.45, -0.15, 0.0, 0.0]
+A user döntése: SE
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-7.800000000000002, -1.8, 0.5, 0.0]
+Az objektum nincs megkerülve
+LEFT          Valid=1293   | Close=0      | Close %=  0.00% | AVG Z=4.13 m | Obstacle=False
+LEFT-CENTER   Valid=112    | Close=0      | Close %=  0.00% | AVG Z=4.73 m | Obstacle=False
+CENTER        Valid=85     | Close=0      | Close %=  0.00% | AVG Z=5.83 m | Obstacle=False
+RIGHT-CENTER  Valid=476    | Close=0      | Close %=  0.00% | AVG Z=5.14 m | Obstacle=False
+RIGHT         Valid=52     | Close=0      | Close %=  0.00% | AVG Z=4.87 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SLAM
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:SLAM balra
+Akutáls kordináták: [0.45, 0.3, 0.0, 0.0]
+A user döntése: SB
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-7.800000000000002, -1.5, 0.5, 0.0]
+Az objektum nincs megkerülve
+LEFT          Valid=800    | Close=0      | Close %=  0.00% | AVG Z=4.00 m | Obstacle=False
+LEFT-CENTER   Valid=167    | Close=0      | Close %=  0.00% | AVG Z=4.61 m | Obstacle=False
+CENTER        Valid=192    | Close=0      | Close %=  0.00% | AVG Z=5.78 m | Obstacle=False
+RIGHT-CENTER  Valid=752    | Close=0      | Close %=  0.00% | AVG Z=5.25 m | Obstacle=False
+RIGHT         Valid=16     | Close=0      | Close %=  0.00% | AVG Z=2.34 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SLAM
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:SLAM balra
+Akutáls kordináták: [0.45, 0.75, 0.0, 0.0]
+A user döntése: SB
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-7.800000000000002, -1.2, 0.5, 0.0]
+Az objektum nincs megkerülve
+LEFT          Valid=3126   | Close=0      | Close %=  0.00% | AVG Z=3.91 m | Obstacle=False
+LEFT-CENTER   Valid=841    | Close=0      | Close %=  0.00% | AVG Z=4.15 m | Obstacle=False
+CENTER        Valid=3      | Close=0      | Close %=  0.00% | AVG Z=4.29 m | Obstacle=False
+RIGHT-CENTER  Valid=221    | Close=0      | Close %=  0.00% | AVG Z=5.04 m | Obstacle=False
+RIGHT         Valid=189    | Close=0      | Close %=  0.00% | AVG Z=4.67 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SLAM
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:SLAM balra
+Akutáls kordináták: [0.45, 1.2, 0.0, 0.0]
+A user döntése: SB
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-7.800000000000002, -0.8999999999999999, 0.5, 0.0]
+Az objektum nincs megkerülve
+LEFT          Valid=7876   | Close=0      | Close %=  0.00% | AVG Z=3.83 m | Obstacle=False
+LEFT-CENTER   Valid=3044   | Close=0      | Close %=  0.00% | AVG Z=4.02 m | Obstacle=False
+CENTER        Valid=88     | Close=0      | Close %=  0.00% | AVG Z=4.62 m | Obstacle=False
+RIGHT-CENTER  Valid=147    | Close=0      | Close %=  0.00% | AVG Z=5.57 m | Obstacle=False
+RIGHT         Valid=323    | Close=0      | Close %=  0.00% | AVG Z=4.51 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SLAM
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:SLAM előre
+Akutáls kordináták: [0.6, 1.2, 0.0, 0.0]
+A user döntése: SE
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-7.800000000000002, -0.5999999999999999, 0.5, 0.0]
+Az objektum nincs megkerülve
+LEFT          Valid=8224   | Close=0      | Close %=  0.00% | AVG Z=3.76 m | Obstacle=False
+LEFT-CENTER   Valid=8425   | Close=0      | Close %=  0.00% | AVG Z=3.91 m | Obstacle=False
+CENTER        Valid=90     | Close=0      | Close %=  0.00% | AVG Z=4.46 m | Obstacle=False
+RIGHT-CENTER  Valid=111    | Close=0      | Close %=  0.00% | AVG Z=5.65 m | Obstacle=False
+RIGHT         Valid=197    | Close=0      | Close %=  0.00% | AVG Z=4.44 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SLAM
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:SLAM jobra
+Akutáls kordináták: [0.6, 0.75, 0.0, 0.0]
+A user döntése: SJ
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-7.950000000000002, -0.8999999999999999, 0.5, 0.0]
+Az objektum nincs megkerülve
+LEFT          Valid=10050  | Close=0      | Close %=  0.00% | AVG Z=3.61 m | Obstacle=False
+LEFT-CENTER   Valid=9125   | Close=0      | Close %=  0.00% | AVG Z=3.78 m | Obstacle=False
+CENTER        Valid=137    | Close=0      | Close %=  0.00% | AVG Z=4.74 m | Obstacle=False
+RIGHT-CENTER  Valid=46     | Close=0      | Close %=  0.00% | AVG Z=4.97 m | Obstacle=False
+RIGHT         Valid=152    | Close=0      | Close %=  0.00% | AVG Z=4.28 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SLAM
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:SLAM jobra
+Akutáls kordináták: [0.6, 0.3, 0.0, 0.0]
+A user döntése: SJ
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-8.100000000000001, -1.2, 0.5, 0.0]
+Az objektum nincs megkerülve
+LEFT          Valid=8231   | Close=0      | Close %=  0.00% | AVG Z=3.67 m | Obstacle=False
+LEFT-CENTER   Valid=3061   | Close=0      | Close %=  0.00% | AVG Z=3.87 m | Obstacle=False
+CENTER        Valid=103    | Close=0      | Close %=  0.00% | AVG Z=4.36 m | Obstacle=False
+RIGHT-CENTER  Valid=159    | Close=0      | Close %=  0.00% | AVG Z=5.53 m | Obstacle=False
+RIGHT         Valid=372    | Close=0      | Close %=  0.00% | AVG Z=4.40 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SLAM
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:SLAM jobra
+Akutáls kordináták: [0.6, -0.15, 0.0, 0.0]
+A user döntése: SJ
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-8.250000000000002, -1.5, 0.5, 0.0]
+Az objektum nincs megkerülve
+LEFT          Valid=4307   | Close=0      | Close %=  0.00% | AVG Z=3.77 m | Obstacle=False
+LEFT-CENTER   Valid=1117   | Close=0      | Close %=  0.00% | AVG Z=3.93 m | Obstacle=False
+CENTER        Valid=2      | Close=0      | Close %=  0.00% | AVG Z=5.09 m | Obstacle=False
+RIGHT-CENTER  Valid=296    | Close=0      | Close %=  0.00% | AVG Z=5.00 m | Obstacle=False
+RIGHT         Valid=196    | Close=0      | Close %=  0.00% | AVG Z=4.46 m | Obstacle=False
+Kuszob: 0.80 m |Akadaly %: 60.0%
+======================================== 
+MODE: False
+STATE: SLAM
+CENTER_BLOCEKD: False
+BAL OLDAL:  0.00%
+KÖZÉP:0.00%
+JOBB OLDAL: 0.00%
+DÖNTÉS:SLAM előre
+Akutáls kordináták: [0.6, -0.15, 0.0, 0.0]
+A user döntése: DEAD
+OBJECT_START_POINT: [0.3, 1.95, 0.0, 0.0]
+Aktuális DRÓN kordináták: [-8.250000000000002, -1.8, 0.5, 0.0]
+Az objektum nincs megkerülve
